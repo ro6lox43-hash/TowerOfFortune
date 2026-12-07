@@ -1,0 +1,11 @@
+name: TowerOfFortune
+version: 1.0
+main: id.tof.TowerOfFortune
+api-version: '1.21'
+commands:
+  tof:
+    description: Tower of Fortune minigame
+    usage: /tof <join|leave|lobby|arena|enable|disable|status|stop>
+permissions:
+  tof.admin:
+    default: op
