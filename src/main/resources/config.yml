@@ -1,0 +1,11 @@
+# Minigame nonaktif sampai admin menjalankan /tof enable
+enabled: false
+# Jumlah minimal pemain agar countdown mulai
+min-players: 2
+# Lama countdown (detik)
+countdown: 20
+# Pemain tereliminasi kalau jatuh sedalam ini di bawah spawn terendah
+void-offset: 15
+# Perintah console untuk pemenang (%player% = nama pemenang)
+reward-commands:
+  - "give %player% diamond 5"
