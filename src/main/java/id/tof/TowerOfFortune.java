@@ -471,5 +471,4 @@ public class TowerOfFortune extends JavaPlugin implements Listener, TabExecutor 
     public void onFood(FoodLevelChangeEvent e) {
         if (e.getEntity() instanceof Player p && players.contains(p.getUniqueId())) e.setCancelled(true);
     }
-
-  
+}
